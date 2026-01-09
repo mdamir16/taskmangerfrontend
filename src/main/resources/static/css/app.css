@@ -1,0 +1,198 @@
+/* =========================
+   GLOBAL
+   ========================= */
+body {
+    font-size: 14px;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* =========================
+   CARDS
+   ========================= */
+.card {
+    border-radius: 8px;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* =========================
+   FORMS
+   ========================= */
+form input,
+form select {
+    height: 38px;
+    font-size: 14px;
+}
+
+form .btn {
+    height: 38px;
+}
+
+/* Category section emphasis */
+#categoryForm {
+    align-items: center;
+}
+
+/* =========================
+   TASK TABLE
+   ========================= */
+.table {
+    font-size: 13px;
+    background-color: #fff;
+}
+
+.table thead th {
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Row hover (visual feedback only) */
+.table tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* =========================
+   BADGES
+   ========================= */
+.badge {
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.badge.bg-warning {
+    color: #212529;
+}
+
+/* =========================
+   ACTION BUTTONS
+   ========================= */
+.table .btn {
+    padding: 3px 8px;
+    font-size: 12px;
+}
+
+/* =========================
+   MODAL
+   ========================= */
+.modal-title {
+    font-weight: 600;
+}
+
+.modal-body input,
+.modal-body select {
+    height: 36px;
+    font-size: 14px;
+}
+
+/* =========================
+   SECTION SPACING
+   ========================= */
+.mb-section {
+    margin-bottom: 24px;
+}
+
+/* =========================
+   DASHBOARD METRICS
+   ========================= */
+.dashboard-metrics {
+    margin-top: 32px;
+}
+
+.metric-card {
+    border-radius: 10px;
+    border: none;
+    background: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.metric-card h6 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #6c757d;
+    margin-bottom: 8px;
+}
+
+.metric-card h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* =========================
+   METRIC COLORS
+   ========================= */
+.metric-card.total h2 {
+    color: #0d6efd; /* Bootstrap primary */
+}
+
+.metric-card.completed h2 {
+    color: #198754; /* Bootstrap success */
+}
+
+.metric-card.pending h2 {
+    color: #fd7e14; /* Bootstrap warning */
+}
+
+/* =========================
+   STATUS BADGES (REFINED)
+   ========================= */
+.badge {
+    min-width: 92px;
+    text-align: center;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    border-radius: 12px;
+}
+
+/* Pending */
+.badge-status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffe69c;
+}
+
+/* Completed */
+.badge-status-completed {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+
+/* Overdue */
+.badge-status-overdue {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f1aeb5;
+}
+
